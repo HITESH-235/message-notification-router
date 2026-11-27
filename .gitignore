@@ -1,0 +1,42 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+/.aws/
+/.agents/
+/.codex/
+/.venv/
+/venv/
+
+# Local challenge materials and historical tooling
+/dataset/
+/AGENTS.md
+/CLAUDE.md
+/problem_statement.md
+/code/evaluation/main.py
+/code/log_turn.py
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Generated data and run logs
+/whatsapp_data.db
+/whatsapp_data.db-*
+/output.csv
+/output.before-run.csv
+*.log
+/chat_transcript/
+/chat_transcript.txt
+
+# Downloaded models and inference caches
+/.cache/
+/.ollama/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
